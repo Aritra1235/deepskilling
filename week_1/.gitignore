@@ -1,0 +1,9 @@
+*.class
+**/out/
+**/target/
+**/build/
+**/render_out/
+**/output/Pasted image.png
+.idea/
+.vscode/
+.DS_Store
